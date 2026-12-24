@@ -1,7 +1,7 @@
 ---
 title: "Age-dependent responses of lung fibroblasts during influenza A virus infection"
 collection: publications
-category: manuscripts
+category: in revision
 permalink: /publication/2026-01-03-age-dependent-lung-fibroblasts
 date: 2026-01-03
 venue: 'Manuscript under revision'
