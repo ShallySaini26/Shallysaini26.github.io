@@ -6,4 +6,5 @@ permalink: /publication/2021-01-01-designed-proteins-nanocages
 date: 2021-01-01
 venue: 'Science'
 paperurl: 'https://pubmed.ncbi.nlm.nih.gov/33795432/'
+excerpt: 'Divine R, Dang HV, Ueda G, Fallas JA, Vulovic I, Sheffler W, Saini S, et al.'
 ---
