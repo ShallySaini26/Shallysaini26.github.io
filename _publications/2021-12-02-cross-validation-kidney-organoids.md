@@ -6,4 +6,5 @@ permalink: /publication/2021-12-02-cross-validation-kidney-organoids
 date: 2021-12-02
 venue: 'JCI Insight'
 paperurl: 'https://pubmed.ncbi.nlm.nih.gov/34767537/'
+excerpt: 'Helms L, Marchiano S, Stanaway IB, Hsiang TY, Juliar BA, Saini S, et al.'
 ---
