@@ -6,4 +6,5 @@ permalink: /publication/2021-12-01-f-domain-valency
 date: 2021-12-01
 venue: 'EMBO Reports'
 paperurl: 'https://pubmed.ncbi.nlm.nih.gov/34698433/'
+excerpt: 'Zhao YT, Fallas JA, Saini S, et al.'
 ---
